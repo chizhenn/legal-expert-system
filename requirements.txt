@@ -1,4 +1,4 @@
 streamlit
 dashscope
-pyswip
+pyswip>=0.3.0
 graphviz

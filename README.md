@@ -2,7 +2,7 @@
 
 An AI-powered expert system that answers family-law questions (marriage, divorce, custody, maintenance, matrimonial assets) under Malaysia's **Law Reform (Marriage and Divorce) Act 1976**. A Prolog knowledge base holds the legal rules, and an LLM (Qwen) turns the user's natural-language question into rule-based reasoning, asks follow-up questions, and explains the answer with a decision tree.
 
-Knowledge Representation & Reasoning group project. My role was Knowledge Engineer: I built the Prolog knowledge base.
+Knowledge Representation & Reasoning group project. 
 
 **Tech stack:** Python, Prolog (SWI-Prolog, PySwip), Streamlit, Qwen LLM (Alibaba Cloud DashScope), Graphviz
 
